@@ -24,4 +24,4 @@ void CS5490::setBaudRate(long value){
 	cSerial->begin(value);
 	return;
 }
-```C++
+```
