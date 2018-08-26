@@ -17,23 +17,33 @@ Here you will learn how to correctly make a cs5490 instance for you board
 
 1. Arduino UNO and ESP8622
 Custom Arduino Boards uses software serial, so you need to define TX and RX pins.
-`CS5490 line(MCLK,rx,tx);`
+```C++
+CS5490 line(MCLK,rx,tx);
+```
 
 2. ESP 32 and Arduino MEGA
 It uses by Serial2 default.
-`CS5490 line(MCLK);`
+```C++
+CS5490 line(MCLK);
+```
 
 <h2> Begin communication </h2>
 At setup code, you need to begin serial communication. 
 
- `line.begin(baudRate);`
+ ```C++
+line.begin(baudRate);
+```
 
 <h2> Reading and Writing </h2>
 See Methods page and choose a register to read or write <br>
 You can read any register with
 
- `line.readReg( page, address);`
+ ```C++
+line.readReg(page, address);
+```
 
 You can write any register with
 
- `line.write(page, address, value)`
+ ```C++
+line.write(page, address, value)
+```
