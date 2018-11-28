@@ -1,1 +1,1 @@
-line variable is consider the default instance of the class CS5490 for every example in this Wiki
+"line" variable is consider the default instance of the class CS5490 for every example in this Wiki
