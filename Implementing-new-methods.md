@@ -55,7 +55,7 @@ CS5490::setCurrentHPF(){
   this->read(16,0);
   // Set new byte values
   this->data[3] |= 1 << 3; // set bit 3
-  this->data[3] &= 0 << 4; // clear bit 4
+  this->data[3] &= 0b11101111; // clear bit 4
   // Writes the new configuration
   this->write(16,0);
 }
